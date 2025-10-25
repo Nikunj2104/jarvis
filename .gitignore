@@ -22,3 +22,5 @@ myenv
 
 .env
 .vscode
+
+.python-version
